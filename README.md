@@ -5,6 +5,7 @@ This repository features a collection of three technical prototypes developed in
 - Functional UI elements (crosshairs, HUD basics)
 - Essential 2D/3D assets to define platforms, targets, and boundaries.
 - Clear visual feedback for mechanics (e.g., bullet impacts or jump animations).
+
 ***NOTE:*** The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
 
 
