@@ -6,7 +6,6 @@ Visuals and Assets:
 - Essential 2D/3D assets to define platforms, targets, and boundaries.
 - Clear visual feedback for mechanics (e.g., bullet impacts or jump animations).
 ***NOTE:*** The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
-
 <br/><br/>
 The project consists of the following exercises:
 - **Unity 1:** 3D First-Person Shooter
