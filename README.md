@@ -9,7 +9,7 @@ This repository features a collection of three technical prototypes developed in
 ***NOTE:*** The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
 
 
-## The project consists of the following exercises:
+## Project Exercises:
 - **Unity 1:** 3D First-Person Shooter
 - **Unity 2:** 2D Platformer
 - **Unity 3:** 3D Shooter (Advanced/Alternative)
