@@ -7,6 +7,7 @@ This repository features a collection of three technical prototypes developed in
 - Clear visual feedback for mechanics (e.g., bullet impacts or jump animations).
 ***NOTE:*** The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
 
+
 ## The project consists of the following exercises:
 - **Unity 1:** 3D First-Person Shooter
 - **Unity 2:** 2D Platformer
