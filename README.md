@@ -10,6 +10,6 @@ This repository features a collection of three technical prototypes developed in
 
 
 ## Project Exercises:
-- **Unity 1:** 3D First-Person Shooter
-- **Unity 2:** 2D Platformer
-- **Unity 3:** 3D Shooter (Advanced/Alternative)
+- **Unity 1:** This is a single-level 3D First-Person Shooter game that implements the basic physics mechanisms such as jump.
+- **Unity 2:** This is a single-level 2D Platformer game in which the player must arrive at the end point of the level.
+- **Unity 3:** This is a 3D Shooter game and it's an extension of the first game.
