@@ -5,11 +5,12 @@ This repository features a collection of three technical prototypes developed in
 - Functional UI elements (HUD basics)
 - Essential 2D/3D assets to define platforms, targets, and boundaries.
 - Clear visual feedback for mechanics (e.g. bullet impacts or jump animations).
+Basic visual assets, including enemy FOV and player shields, were created with Blender.
 
 ***NOTE:*** The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
 
 
 ## Project Exercises:
-- **Unity 1:** This is a single-level 3D First-Person Shooter game that implements the basic physics mechanisms such as jump.
+- **Unity 1:** This is a single-level 3D First-Person Shooter game that implements the basic physics mechanisms such as player jump and projectile throwing and enemy basic AI for moving and attacking.
 - **Unity 2:** This is a single-level 2D Platformer game in which the player must arrive at the end point of the level.
 - **Unity 3:** This is a 3D Shooter game and it's an extension of the first game.
