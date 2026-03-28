@@ -11,6 +11,7 @@ Basic visual assets, including enemy FOV and player shields, were created using 
 <ins>***NOTE:***</ins> The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
 <br></br>
 
+
 ## Project Overview
 ### Unity 1: 3D First-Person Shooter (Basics)
 A single-level 3D FPS designed to explore fundamental game development concepts. This project served as a sandbox for implementing physics-based mechanics and core gameplay loops.
