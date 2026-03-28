@@ -27,3 +27,9 @@ Basic visual assets, including enemy FOV and player shields, were created using 
 
 ## Project Overview
 ### Unity 1: 3D First-Person Shooter (Basics)
+
+
+### Unity 2: 2D Stickman Platformer
+
+### Unity 3: Advanced 3D Third-Person Shooter
+
