@@ -42,4 +42,13 @@ A classic 2D platforming experience focused on level design and animation workfl
 <br></br>
 
 ### Unity 3: Advanced 3D Third-Person Shooter
-
+An evolution of the first project, this multi-level TPS introduces more complex systems, including inventory management and objective-based gameplay.
+- Structure: Features three distinct levels, each with specific on-screen objectives.
+- Systems:
+  - Inventory & Collectibles: Includes a system for gathering resources (Ore, Health, Energy, Keys).
+  - Point-and-Click Movement: Dynamic player navigation via screen clicks.
+- Controls:
+  - Shift: Toggle Walk/Run
+  - M: Open Inventory | Esc: Settings
+  - C: Interact (Open/Close Doors)
+  - 1, 2, 3: Skills (Projectile, Shield, Dash)
