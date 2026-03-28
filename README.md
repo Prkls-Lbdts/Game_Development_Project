@@ -6,9 +6,9 @@ This repository features a collection of three technical prototypes developed in
 - Essential 2D/3D assets to define platforms, targets, and boundaries.
 - Clear visual feedback for mechanics (e.g. bullet impacts or jump animations).
 
-Basic visual assets, including enemy FOV and player shields, were created with Blender.
+Basic visual assets, including enemy FOV and player shields, were created using **Blender**.
 
-***NOTE:*** The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
+<ins>***NOTE:***</ins> The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
 
 
 ## Project Exercises:
