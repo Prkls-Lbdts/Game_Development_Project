@@ -31,6 +31,7 @@ A single-level 3D FPS designed to explore fundamental game development concepts.
 - Mechanics: WASD movement, mouse-click combat, player jumping, and projectile physics.
 - AI: Basic enemy behavior, including pathfinding and attacking.
 - Goal: Technical practice on Unity's 3D engine and physics system.
+<br></br>
 
 ### Unity 2: 2D Stickman Platformer
 
