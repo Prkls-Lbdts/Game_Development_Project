@@ -27,9 +27,13 @@ Basic visual assets, including enemy FOV and player shields, were created using 
 
 ## Project Overview
 ### Unity 1: 3D First-Person Shooter (Basics)
-
+A single-level 3D FPS designed to explore fundamental game development concepts. This project served as a sandbox for implementing physics-based mechanics and core gameplay loops.
+- Mechanics: WASD movement, mouse-click combat, player jumping, and projectile physics.
+- AI: Basic enemy behavior, including pathfinding and attacking.
+- Goal: Technical practice on Unity's 3D engine and physics system.
 
 ### Unity 2: 2D Stickman Platformer
+
 
 ### Unity 3: Advanced 3D Third-Person Shooter
 
