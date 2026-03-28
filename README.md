@@ -9,7 +9,7 @@ This repository features a collection of three technical prototypes developed in
 Basic visual assets, including enemy FOV and player shields, were created using **Blender**.
 
 <ins>***NOTE:***</ins> The art direction is kept at a foundational level to maintain focus on high-performance code and physics accuracy.
-
+<br></br>
 
 ## Project Overview
 ### Unity 1: 3D First-Person Shooter (Basics)
