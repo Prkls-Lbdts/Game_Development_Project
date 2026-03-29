@@ -15,27 +15,27 @@ Basic visual assets, including enemy FOV and player shields, were created using 
 ## Project Overview
 ### Unity 1: 3D First-Person Shooter (Basics)
 A single-level 3D FPS designed to explore fundamental game development concepts. This project served as a sandbox for implementing physics-based mechanics and core gameplay loops.
-- Mechanics: WASD movement, mouse-click attack with projectile throwing, player jumping and projectile physics.
-- AI: Basic enemy behavior, including pathfinding and attacking.
-- Goal: Technical practice on Unity's 3D engine and physics system.
+- **Mechanics:** WASD movement, mouse-click attack with projectile throwing, player jumping and projectile physics.
+- **AI:** Basic enemy behavior, including pathfinding and attacking.
+- **Goal:** Technical practice on Unity's 3D engine and physics system.
 <br></br>
 
 ### Unity 2: 2D Stickman Platformer
 A classic 2D platforming experience focused on level design and animation workflows.
-- Gameplay: Navigate a stickman through various obstacles and enemies to reach the finish line.
-- Technical Features: Custom animation clips created via Sprite Sheets.
+- **Gameplay:** Navigate a stickman through various obstacles and enemies to reach the finish line.
+- **Technical Features:** Custom animation clips created via Sprite Sheets.
   - State management using the Unity Animator component.
   - Basic UI implementation with a functional Pause Menu and difficulty configuration setting.
 <br></br>
 
 ### Unity 3: Advanced 3D Third-Person Shooter
 An evolution of the first project, this multi-level TPS introduces more complex systems, including inventory management and objective-based gameplay.
-- Structure: Features three distinct levels, each with specific on-screen objectives.
-- Systems:
-  - Inventory & Collectibles: Includes a system for gathering resources (Ore, Health, Energy, Keys).
-  - Point-and-Click Movement: Dynamic player navigation via screen clicks.
-- Controls:
-  - Shift: Toggle Walk/Run
-  - M: Open Inventory | Esc: Settings
-  - C: Interact (Open/Close Doors)
-  - 1, 2, 3: Skills (Projectile, Shield, Dash)
+- **Structure:** Features three distinct levels, each with specific on-screen objectives.
+- **Systems:**
+  - **Inventory & Collectibles:** Includes a system for gathering resources (Ore, Health, Energy, Keys).
+  - **Point-and-Click Movement:** Dynamic player navigation via screen clicks.
+- **Controls:**
+  - **Shift:** Toggle Walk/Run
+  - **M:** Open Inventory | **Esc:** Settings
+  - **C:** Interact (Open/Close Doors)
+  - **1, 2, 3:** Skills (Projectile, Shield, Dash)
