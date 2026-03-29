@@ -31,11 +31,13 @@ A classic 2D platforming experience focused on level design, game mechanics and 
 <br></br>
 
 ### Unity 3: Advanced 3D Third-Person Shooter
-An evolution of the first project, this multi-level TPS introduces more complex systems, including inventory management and objective-based gameplay.
-- **Structure:** Features three distinct levels, each with specific on-screen objectives.
-- **Systems:**
-  - **Inventory & Collectibles:** Includes a system for gathering resources (Ore, Health, Energy, Keys).
-  - **Point-and-Click Movement:** Dynamic player navigation via screen clicks.
+An evolution of the initial FPS project, this multi-level TPS introduces complex systems, inventory management, and objective-based gameplay for a complete user experience.
+- **Gameplay:** Features three distinct levels, each with specific on-screen objectives.
+- **Core Systems:**
+  - **Inventory & Collectibles:** Includes a system for gathering resources(Ore, Health, Energy, Keys).
+  - **Point-and-Click Movement:** Dynamic player navigation using screen clicks.
+- **Audio Integration:** Implemented immersive background soundscapes and specific sound effects for player abilities and interactions.
+- **DOTween Integration:** Leveraged the DOTween engine for smoother UI transitions and in-game animations, enhancing the overall game feel.
 - **Controls:**
   - **Shift:** Toggle Walk/Run
   - **M:** Open Inventory | **Esc:** Settings
