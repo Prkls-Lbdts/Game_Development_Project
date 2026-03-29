@@ -21,7 +21,7 @@ A single-level 3D FPS designed to explore fundamental game development concepts.
 <br></br>
 
 ### Unity 2: 2D Stickman Platformer
-A classic 2D platforming experience focused on level design and animation workflows.
+A classic 2D platforming experience focused on level design, game mechanics and animation workflows.
 - **Gameplay:** Navigate a stickman through various obstacles and enemies to reach the finish line.
 - **Technical Features:** Custom animation clips created via Sprite Sheets.
   - State management using the Unity Animator component.
